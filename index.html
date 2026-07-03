@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search App</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <div class="logo">
+            🎬 Movie Search
+        </div>
+
+        <button id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+            Dark Mode
+        </button>
+
+    </header>
+
+    <!-- ================= SEARCH ================= -->
+
+    <section class="search-section">
+
+        <h1>Find Your Favourite Movies</h1>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="movieInput"
+                placeholder="Enter Movie Name..."
+            >
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Search
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= LOADING ================= -->
+
+    <div id="loading" class="loading hidden">
+        <i class="fa-solid fa-spinner fa-spin"></i>
+        Searching Movie...
+    </div>
+
+    <!-- ================= MOVIE DETAILS ================= -->
+
+    <section id="movieContainer">
+
+        <!-- Movie details will appear here -->
+
+    </section>
+
+    <!-- ================= TRENDING MOVIES ================= -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                🔥 Trending Movies
+            </h2>
+
+        </div>
+
+        <div id="trendingMovies" class="movie-grid">
+
+            <!-- Trending movie cards -->
+
+        </div>
+
+    </section>
+
+    <!-- ================= FAVORITES ================= -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <h2>
+                ❤️ Favorite Movies
+            </h2>
+
+        </div>
+
+        <div id="favoriteMovies" class="movie-grid">
+
+            <div class="empty">
+                No favorite movies added.
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SEARCH HISTORY ================= -->
+
+    <section class="section">
+
+        <div class="section-title history-title">
+
+            <h2>
+                📜 Search History
+            </h2>
+
+            <button id="clearHistory">
+
+                <i class="fa-solid fa-trash"></i>
+
+                Clear History
+
+            </button>
+
+        </div>
+
+        <ul id="historyList">
+
+            <!-- Search history -->
+
+        </ul>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Movie Search App | Built using HTML, CSS, JavaScript & OMDb API
+        </p>
+
+    </footer>
+
+    <!-- ================= SCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
